@@ -11,4 +11,15 @@ cask "launcher" do
   depends_on arch: :arm64
 
   app "Launcher.app"
+
+  # The beta is signed with Apple Development and is not notarized yet; strip
+  # the quarantine flag like the OpenTraffic cask does, so Gatekeeper does not
+  # block the first launch. Remove this once the app is notarized.
+  preflight_steps do
+    terminate_process "Launcher"
+  end
+
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Launcher.app"]
+  end
 end
