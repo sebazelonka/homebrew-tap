@@ -1,0 +1,14 @@
+cask "launcher" do
+  version "0.1.28"
+  sha256 "7e4dedf4a5e9b9f799b073cd9a7e5b2f67300301f0b65e5aac1dd4177f826259"
+
+  url "https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.28/Launcher-0.1.28-arm64.dmg"
+  name "Launcher"
+  desc "Keyboard-driven launcher for macOS"
+  homepage "https://github.com/navulio/launcher"
+
+  depends_on macos: :sequoia
+  depends_on arch: :arm64
+
+  app "Launcher.app"
+end
