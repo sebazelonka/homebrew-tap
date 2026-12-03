@@ -1,0 +1,14 @@
+Casks/launcher.rb
+  h_13ff512929856b 2-3,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ad1f919a9ed43f8c89430f3a5090c48e768bd014",
+  "prompts": {},
+  "humans": {
+    "h_13ff512929856b": {
+      "author": "Sebastian Zelonka <github@zlnk.im>"
+    }
+  }
+}
