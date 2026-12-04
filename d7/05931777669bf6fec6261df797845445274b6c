@@ -1,0 +1,19 @@
+Casks/launcher.rb
+  s_0a1a8ea9690e46::t_38a31c57bda892 2-3,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d705931777669bf6fec6261df797845445274b6c",
+  "prompts": {},
+  "sessions": {
+    "s_0a1a8ea9690e46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21d37-56ab-74e3-8a9c-4f411e20119b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Sebastian Zelonka <github@zlnk.im>"
+    }
+  }
+}
