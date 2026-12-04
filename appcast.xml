@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Launcher</title>
+    <link>https://github.com/sebazelonka/homebrew-tap</link>
+    <description>Actualizaciones de Launcher.</description>
+    <language>es</language>
+    <item>
+      <title>Launcher 0.1.33</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 04 Dec 2026 12:29:51 -0300</pubDate>
+      <enclosure url="https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.33/Launcher-0.1.33-arm64.dmg" sparkle:edSignature="2F6p1HT/PXpv+fY9qXK12X/SU3NBWbTN6gVDwird1YVnyNtfiRviYTyRiUimHiUgFHvJjKpGA4VcLpLssJz1DQ==" length="19045207" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
