@@ -1,8 +1,8 @@
 cask "launcher" do
-  version "0.1.31"
-  sha256 "f477350ccd1a9f1329dfb27b6a6ebfb2b3813ba7c9287a7aa1b75d3bbb9e94ca"
+  version "0.1.32"
+  sha256 "586862f85c9a467369b970a9ecad230bbbbd88ae05bc402bd3a1ab9903faa18a"
 
-  url "https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.31/Launcher-0.1.31-arm64.dmg"
+  url "https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.32/Launcher-0.1.32-arm64.dmg"
   name "Launcher"
   desc "Keyboard-driven launcher for macOS"
   homepage "https://github.com/navulio/launcher"
