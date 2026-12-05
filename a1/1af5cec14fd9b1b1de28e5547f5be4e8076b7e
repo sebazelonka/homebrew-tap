@@ -1,0 +1,19 @@
+appcast.xml
+  s_ef6e3ef65e1b26::t_bf57cccdcaffab 9-11,13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a11af5cec14fd9b1b1de28e5547f5be4e8076b7e",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e3ef65e1b26": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e2a1eea6fffeAGaergR3tcP2Uc",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Sebastian Zelonka <github@zlnk.im>"
+    }
+  }
+}
