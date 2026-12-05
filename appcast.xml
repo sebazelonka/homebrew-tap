@@ -6,12 +6,12 @@
     <description>Actualizaciones de Launcher.</description>
     <language>es</language>
     <item>
-      <title>Launcher 0.1.33</title>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
+      <title>Launcher 0.1.34</title>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.1.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 04 Dec 2026 12:29:51 -0300</pubDate>
-      <enclosure url="https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.33/Launcher-0.1.33-arm64.dmg" sparkle:edSignature="2F6p1HT/PXpv+fY9qXK12X/SU3NBWbTN6gVDwird1YVnyNtfiRviYTyRiUimHiUgFHvJjKpGA4VcLpLssJz1DQ==" length="19045207" type="application/octet-stream" />
+      <pubDate>Fri, 04 Dec 2026 22:44:58 -0300</pubDate>
+      <enclosure url="https://github.com/sebazelonka/homebrew-tap/releases/download/launcher-v0.1.34/Launcher-0.1.34-arm64.dmg" sparkle:edSignature="rRwRrFuIg2bNBzikdO928rRMGtkzhOuwif41Gp2khJKYUIrrhgFOzbzSCKrTQlRnnnE7WWaOjzthUGm8poy6DA==" length="20939706" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
