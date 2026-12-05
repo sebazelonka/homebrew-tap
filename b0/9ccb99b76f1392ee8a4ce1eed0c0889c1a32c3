@@ -1,0 +1,19 @@
+Casks/launcher.rb
+  s_ef6e3ef65e1b26::t_bb1d99403e378b 2-3,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b09ccb99b76f1392ee8a4ce1eed0c0889c1a32c3",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e3ef65e1b26": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e2a1eea6fffeAGaergR3tcP2Uc",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Sebastian Zelonka <github@zlnk.im>"
+    }
+  }
+}
