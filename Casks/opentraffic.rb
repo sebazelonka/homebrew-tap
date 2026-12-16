@@ -1,6 +1,6 @@
 cask "opentraffic" do
-  version "0.0.11"
-  sha256 "d9d6f5969ab7ce8c08d1eefd76588ce9aa24d94ba9f52422a274dece7eaab92f"
+  version "0.0.12"
+  sha256 "81d8c678b0717146584c6564b39595aa6202087d6e27c8021c2e6f10db60cb8c"
 
   url "https://open-traffic-site.vercel.app/downloads/OpenTraffic-#{version}.dmg"
   name "OpenTraffic"
